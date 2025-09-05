@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanket More - Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: #004080;
+      color: #fff;
+      padding: 20px;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    section {
+      margin: 40px 0;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #004080;
+      margin-bottom: 10px;
+    }
+    .projects, .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      border: 1px solid #ddd;
+      padding: 15px;
+      border-radius: 6px;
+      background: #fafafa;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      margin: 5px 0;
+      background: #004080;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .btn:hover {
+      background: #0066cc;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #f1f1f1;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Sanket More</h1>
+      <p>MCA • BCA • Aspiring SDET / Full‑Stack Developer</p>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <section id="hero">
+      <h2>Hi, I’m Sanket</h2>
+      <p>I build reliable software and clean user experiences. I completed my MCA from DY Patil Institute of MCA & Management, Pune and BCA from North Maharashtra University Jalgaon. Skilled in frontend, backend, testing, and databases.</p>
+      <a href="#projects" class="btn">See my work</a>
+      <a href="Sanket_More_Resume.pdf" class="btn">Download Resume</a>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>Agriculture Portal</h3>
+          <p>Developed an e-commerce website, Agriculture Portal, using HTML, CSS, and PHP to facilitate the 
+buying and selling of farming equipment. The platform provides a user-friendly interface for farmers 
+to browse, compare and purchase various agricultural tools and machinery.</p>
+        </div>
+        <div class="card">
+          <h3>AI Based face recognize attendance system </h3>
+          <p>Developed an AI-Based Face Recognition Attendance System using Python, designed to automate 
+the process of tracking attendance. The system employs machine learning algorithms and computer 
+vision techniques to accurately identify and verify individuals' faces in real time. </p>
+        </div>
+        <div class="card">
+          <h3>Project Timesheet Tracker </h3>
+          <p>Developed a robust Timesheet Tracker application using Java Swing, designed to streamline 
+employee task management. The application allows employees to log their working hours, track task 
+progress, and generate detailed reports.</p>
+        </div>
+        
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="card">
+          <h3>Languages</h3>
+          <p>Python, C, C++, JavaScript, SQL</p>
+        </div>
+        <div class="card">
+          <h3>Frontend</h3>
+          <p>HTML, CSS, JavaScript, Angular, React, Git</p>
+        </div>
+        <div class="card">
+          <h3>Backend</h3>
+          <p>Spring Boot, REST APIs, MySQL</p>
+        </div>
+        <div class="card">
+          <h3>Testing & DevOps</h3>
+          <p>Selenium, Playwright, Unit Testing, CI/CD (GitHub Actions, Jenkins)</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I enjoy solving problems by writing clean, maintainable code. I'm interested in SDET and software engineering roles where I can combine testing, automation, and development to deliver high-quality software. Outside of coding, I enjoy trekking, traveling, and listening to music.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>You can reach me at:</p>
+      <a href="mailto:sanketmore68826@gmail.com" class="btn">Email Me</a>
+      <a href="https://github.com/sanket7743" class="btn">GitHub</a>
+      <a href="https://linkedin.com/in/your-linkedin" class="btn">LinkedIn</a>
+    </section>
+  </div>
+
+  <footer>
+    <p>• Sanket More • <span id="year"></span></p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
